@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+output/
+*.part
+*.sqlite3
+
+.artifacts/
+*.egg-info/
+/Archive.zip
